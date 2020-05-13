@@ -1,3 +1,1 @@
-Welcome to the luaren wiki!
-
-for
+Lua基础教程
